@@ -43,9 +43,9 @@ gp_regs:
 		"x16", "x17", "x18", "x19", "x20", "x21", "x22",\
 		"x23", "x24", "x25", "x26", "x27", "x28", "x29", ""
 el3_sys_regs:
-	.asciz	"elr_el3", "esr_el3", "mpidr_el1", "scr_el3", "tcr_el3",\
-		"daif", "mair_el3", "spsr_el3", "cptr_el3", "ttbr0_el3",\
-		"sctlr_el3", "far_el3", "sp_el0", "isr_el1", ""
+	.asciz	"elr_el3", "esr_el3", "mpidr_el1", "scr_el3", "daif",\
+		"mair_el3", "spsr_el3", "cptr_el3", "ttbr0_el3", "sctlr_el3",\
+		"far_el3", "tcr_el3", "sp_el0", "isr_el1", ""
 
 #if CTX_INCLUDE_AARCH32_REGS
 aarch32_regs:

@@ -62,8 +62,8 @@ SECTIONS
 		 *      "plat_secondary_reset" encoded into "imm26"
 		 *      parameter of a "b" instruction. This encoding
 		 *      can never overflow, because the BL31_LIMIT is
-		 *      256 kiB, and maximum PC-relative jump offset
-		 *      is ( 256 kiB - 0x230 - 4 ) / 4 = 0xff73, which
+		 *      320 kiB, and maximum PC-relative jump offset
+		 *      is ( 320 kiB - 0x230 - 4 ) / 4 = 0x13f73, which
 		 *      always comfortably fits into 26-bit "imm26"
 		 *      branch instruction argument.
 		 *      The jump offset calculation works as follows:

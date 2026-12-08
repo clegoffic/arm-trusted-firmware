@@ -118,7 +118,7 @@ static void rcar_pwr_domain_suspend_finish(const psci_power_state_t
 	}
 }
 
-static void __dead2 rcar_system_off(void)
+static void rcar_system_off(void)
 {
 	u_register_t mpidr = read_mpidr_el1();
 	uint32_t rtn_on;
@@ -130,20 +130,11 @@ static void __dead2 rcar_system_off(void)
 	}
 
 	rcar_scmi_sys_shutdown();
-
-	wfi();
-	ERROR("RCAR System Off: operation not handled.\n");
-	panic();
 }
 
-static void __dead2 rcar_system_reset(void)
+static void rcar_system_reset(void)
 {
 	rcar_scmi_sys_reboot();
-
-	wfi();
-
-	ERROR("RCAR System Reset: operation not handled.\n");
-	panic();
 }
 
 static void __dead2 rcar_pwr_domain_pwr_down_wfi(const psci_power_state_t *target_state)
